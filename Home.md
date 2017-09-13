@@ -37,6 +37,8 @@ Features that are not MVP, but important to consider:
 * User editing of subscriptions
   * User can edit/change the products or variants in the subscription plan.
 
- 
+Gateway Specific Metadata
+ * Different gateways will support different metadata. Common fields will be recorded on the Subscription entity itself and any specialized fields will be put into a key/value metadata container available on the subscription. 
+   
 # Questions / Issues
  * Are changes to plans interesting?  Should we track them?
