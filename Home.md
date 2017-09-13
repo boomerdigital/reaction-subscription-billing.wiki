@@ -38,3 +38,5 @@ Features that are not MVP, but important to consider:
   * User can edit/change the products or variants in the subscription plan.
 
  
+# Questions / Issues
+ * Are changes to plans interesting?  Should we track them?
