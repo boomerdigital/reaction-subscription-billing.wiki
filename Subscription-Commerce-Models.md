@@ -1,4 +1,4 @@
-1. Recurring Orders (Consumables)
+## 1. Recurring Orders (Consumables)
 
 With recurring orders, customers sign up to receive the same shipment of particular products at regular intervals. The customer is typically incentivized to commit to the subscription because of a lower price. Amazon's Subscribe and Save program, for instance, offers a discount of 10 percent or higher plus free shipping when customers sign up to receive monthly shipments of household staples or items that typically run low, such as office supplies, coffee, household goods, diapers, razors, and paper towels. As customers subscribe to more items, their overall discount rises. 
 
@@ -14,7 +14,7 @@ Craft Coffee - https://www.craftcoffee.com/
 The Honest Company - https://www.honest.com/
 
 
-2. Curated Collections (Subscription Boxes)
+## 2. Curated Collections (Subscription Boxes)
 
 With a curated subscription customers sign up to receive a collection of products around a common theme, such as beauty products, pet supplies, coffee, wine, art, clothing, and lifestyle items. Ecommerce sites typically offer subscriptions of varying lengths (three months, six months, one year, etc.), with a lower cost-per-month over longer terms.  
 
@@ -28,7 +28,7 @@ Stitch Fix - https://www.stitchfix.com/
 Trunk Club - https://www.trunkclub.com/ 
 
 
-3. Membership Websites
+## 3. Membership Websites
 
 A knowledge membership website allows unlimited access to information, works best in a niche market where experts are hard to find. For example, if you have in-depth knowledge and experience in the field of financial markets, then you could create a site with unique content in the form of videos, articles, forums and webinars, etc. All of this would be hidden behind a paywall to get customers to pay a monthly or yearly subscription fee to access valuable insider knowledge.
 
