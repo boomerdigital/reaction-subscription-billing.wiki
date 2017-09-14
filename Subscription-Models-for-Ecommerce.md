@@ -4,7 +4,7 @@ With recurring orders, customers sign up to receive the same shipment of a parti
 
 The appeal to customers is clear: savings and convenience. They can save a hefty amount of money on purchases they'd likely make anyway, and it's more convenient to sign up for recurring delivery than to remember to restock those items as they run out. Yet recurring subscriptions are also a big win for ecommerce sites. Knowing that you can count on that future order makes inventory management easier and more efficient. Guaranteed future revenue that doesn't require an outlay for remarketing is the ultimate win.
 
-2. Curated Collections
+2. Curated Collections (Subscription Boxes)
 
 With a curated subscription customers sign up to receive a collection of products around a common theme, such as beauty products, pet toys, coffee or wine. Ecommerce sites typically offer subscriptions of varying lengths (three months, six months, one year, etc.), with a lower cost-per-month over longer terms.
 
