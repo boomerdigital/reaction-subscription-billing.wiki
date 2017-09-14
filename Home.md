@@ -6,7 +6,10 @@
 Subscriptions play an important and ever increasing role in the e-commerce landscape. 
 
 ## Gateway target
-  The focus of the MVP will be to get subscriptions working against the Stripe Subscriptions as an initial backend.  The design will take care to avoid any coupling with Stripe that would prevent it from working with other services for subscriptions such as Chargify, Recurly, Etc.  The internal implementation should use configuration and some kind of strategy pattern to support different implementations.
+  The focus of the MVP will be to get subscriptions working against the Stripe Subscriptions as an initial backend.  The design will take care to avoid any coupling with Stripe that would prevent it from working with other services for subscriptions such as Chargify, Recurly, Etc.  The implementation will make use of the GoF Adapter pattern to provide an easy way to implement different Gateway API's.   
+
+See:
+  http://loredanacirstea.github.io/es6-design-patterns/#adapter 
 
 ## Functionality required in a first version/MVP
 
