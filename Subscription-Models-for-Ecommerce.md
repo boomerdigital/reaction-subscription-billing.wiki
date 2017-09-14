@@ -4,10 +4,10 @@ With recurring orders, customers sign up to receive the same shipment of particu
 
 The appeal to customers is clear: savings and convenience. They can save a hefty amount of money on purchases they'd likely make anyway, and it's more convenient to sign up for recurring delivery than to remember to restock those items as they run out. Yet recurring subscriptions are also a big win for ecommerce sites. Knowing that you can count on that future order makes inventory management easier and more efficient. Guaranteed future revenue that doesn't require an outlay for remarketing is the ultimate win.
 
-Examples: 
-Amazon Subscribe & Save - https://www.amazon.com/Subscribe-Save/
-Dollar Shave Club - https://www.dollarshaveclub.com/
-Craft Coffee - https://www.craftcoffee.com/
+Examples:  
+Amazon Subscribe & Save - https://www.amazon.com/Subscribe-Save/ . 
+Dollar Shave Club - https://www.dollarshaveclub.com/ . 
+Craft Coffee - https://www.craftcoffee.com/ . 
 
 2. Curated Collections (Subscription Boxes)
 
@@ -15,10 +15,10 @@ With a curated subscription customers sign up to receive a collection of product
 
 Savings aren't typically the main driver of these subscriptions, though. Instead, product discovery is the most appealing factor of curated subscription models. Busy customers seem to delight in discovering new products they might not have time to shop for otherwise.
 
-Examples:
-Birchbox - https://www.birchbox.com/
-Stitch Fix - https://www.stitchfix.com/
-Trunk Club - https://www.trunkclub.com/
+Examples:  
+Birchbox - https://www.birchbox.com/ . 
+Stitch Fix - https://www.stitchfix.com/ . 
+Trunk Club - https://www.trunkclub.com/ . 
 
 3. Membership Websites
 
@@ -26,6 +26,6 @@ A knowledge membership website allows unlimited access to information, works bes
 
 A buffet content website, for example streaming services such as Netflix and Hulu, works best when new and diverse content is added regularly. These services are enticing because they give you access to an unlimited amount of music, videos or movies from a buffet of content.
 
-Examples: 
-Audible - http://www.audible.com/
+Examples:  
+Audible - http://www.audible.com/ . 
 
