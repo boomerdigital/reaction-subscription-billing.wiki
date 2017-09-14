@@ -44,4 +44,5 @@ Gateway Specific Metadata
  * Different gateways will support different metadata. Common fields will be recorded on the Subscription entity itself and any specialized fields will be put into a key/value metadata container available on the subscription. 
    
 # Questions / Issues
+ * Do we support the case where the subscription billing system differs from the Payment/System. ( Should be out of scope for now).
  * Are changes to plans interesting?  Should we track them?
