@@ -11,6 +11,8 @@ Dollar Shave Club - https://www.dollarshaveclub.com/
 
 Craft Coffee - https://www.craftcoffee.com/
 
+The Honest Company - https://www.honest.com/
+
 
 2. Curated Collections (Subscription Boxes)
 
