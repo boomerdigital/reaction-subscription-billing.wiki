@@ -46,3 +46,4 @@ Gateway Specific Metadata
 # Questions / Issues
  * Do we support the case where the subscription billing system differs from the Payment/System. ( Should be out of scope for now).
  * Are changes to plans interesting?  Should we track them?
+ * Plans will be created independently of Subscriptions inside of the Stripe admin.  What if anything must be shown/managed within reaction for plans?
